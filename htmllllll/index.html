@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ash's Cake Shop</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      padding: 50px 20px;
+    }
+    h1 {
+      font-size: 3em;
+      background: linear-gradient(to right, #ffb347, #ffcc33);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 20px rgba(255, 204, 51, 0.6);
+    }
+    p {
+      font-size: 1.2em;
+      color: #ddd;
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      font-size: 1em;
+      font-weight: bold;
+      background: #ffcc33;
+      color: #333;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ffb347;
+    }
+    #about {
+      display: none;
+      margin: 40px auto;
+      max-width: 1000px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      text-align: center;
+    }
+    h2 {
+      color: #ffcc33;
+      margin-bottom: 20px;
+    }
+    .cake-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .cake-item {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 15px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(255,255,255,0.1);
+    }
+    .cake-item img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(255,255,255,0.2);
+    }
+    .cake-item p {
+      margin-top: 10px;
+      font-size: 1.1em;
+      color: #fff;
+    }
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      color: #aaa;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Ash's Cake Shop</h1>
+    <p>Delicious Cakes for Every Occasion</p>
+    <button onclick="document.getElementById('about').style.display='block'">See Our Cakes</button>
+  </header>
+
+  <section id="about">
+    <div style="display:flex; align-items:center; justify-content:center; gap:20px; margin-bottom:20px;">
+      <h2 style="margin:0;">🎂 Our Cakes & Prices</h2>
+      <button id="deliveryBtn2" style="margin:0;">Delivery</button>
+    </div>
+
+    <div class="cake-gallery">
+      <div class="cake-item">
+        <!-- image here -->
+        <img src="https://www.inkatrinaskitchen.com/wp-content/uploads/2021/01/Chocolate-Overload-Cake-10-wm-1360.jpg" alt="Chocolate Overload Cake">
+        <p><b>Chocolate Overload Cake</b><br>₱850</p>
+      </div>
+
+      
+
+      <div class="cake-item">
+  <!-- image here -->
+  <img src="https://bakeitwithlove.com/wp-content/uploads/2022/09/red-velvet-cake-sq.jpg" alt="Red Velvet Cake">
+  <p><b>Red Velvet Cake</b><br>₱800</p>
+</div>
+
+      <div class="cake-item">
+        <!-- image here -->
+        <img src="https://i.pinimg.com/originals/21/07/51/210751e96f6d24268576fd30a4ae84a6.jpg" alt="Ube Cake">
+        <p><b>Classic Ube Cake</b><br>₱750</p>
+      </div>
+
+      <div class="cake-item">
+        <!-- image here -->
+        <img src="https://tse1.mm.bing.net/th/id/OIP.n_kdRrLkbSXxUCIm1HFeUAHaJQ?rs=1&pid=ImgDetMain&o=7&rm=3.jpg" alt="Mocha Crunch Cake">
+        <p><b>Mocha Crunch Cake</b><br>₱800</p>
+      </div>
+
+      <div class="cake-item">
+        <!-- image here -->
+        <img src="https://tse3.mm.bing.net/th/id/OIP.-_Pmz135cKc48S6RAQAYqwAAAA?rs=1&pid=ImgDetMain&o=7&rm=3.jpg" alt="Cheese Cake">
+        <p><b>Cheese Cake</b><br>₱700</p>
+      </div>
+
+ <div class="cake-item">
+        <!-- image here -->
+        <img src="https://th.bing.com/th/id/OIP.S0VquYyFvbvT5COzgTNqxwHaLL?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3.jpg" alt="Weeding Cake">
+        <p><b>Weeding Cake</b><br>₱4000</p>
+      </div>
+
+       <div class="cake-item">
+        <!-- image here -->
+        <img src="https://tse4.mm.bing.net/th/id/OIP.haiA6JMMuSkLgMrOELlWYgAAAA?pid=ImgDet&w=183&h=183&c=7&o=7&rm=3.jpg" alt="Cream O Cake">
+        <p><b>creaam O Cake</b><br>₱890</p>
+      </div>
+
+      <div class="cake-item">
+        <!-- image here -->
+        <img src="https://www.eat-this.org/wp-content/uploads/2019/07/no-bake-mango-cake-15-960x1440@2x.jpg" alt="Mango Cake">
+        <p><b>mango cake</b><br>₱600</p>
+      </div>
+
+      <div class="cake-item">
+        <!-- image here -->
+        <img src="https://tatyanaseverydayfood.com/wp-content/uploads/2022/05/Strawberry-Shortcake-Cake-Recipe-3.jpg" alt="Strawberry Cake">
+        <p><b>strawberry short cake</b><br>₱700</p>
+      </div>
+
+      <div class="cake-item">
+        <!-- image here -->
+        <img src="https://charlotteslivelykitchen.com/wp-content/uploads/2019/01/coffee-cake-3.jpg" alt="Coffe Cake">
+        <p><b>strawberry short cake</b><br>₱550</p>
+      </div>
+
+      <div class="cake-item">
+        <!-- image here -->
+        <img src="https://www.mybakingaddiction.com/wp-content/uploads/2023/03/plated-gooey-butter-cake-hero.jpg" alt="Butter Cake">
+        <p><b>Butter cake</b><br>₱120</p>
+      </div>
+      <div class="cake-item">
+        <!-- image here -->
+        <img src="https://i.pinimg.com/originals/e9/1c/b9/e91cb9b0e38be83872bed7661e474981.jpg" alt="Birthday Cake">
+        <p><b>Birthday Cake</b><br>₱800</p>
+      </div>
+      <!-- other cake items ... -->
+      <div class="cake-item">
+        <!-- image here -->
+        <img src="custom-cake.jpg" alt="Customized Cake">
+        <p><b>Customized Cakes</b><br>Starting at ₱1000</p>
+      </div>
+    </div>
+
+    <h2>📍 Location</h2>
+    <p>Toledo City, Cebu, Philippines</p>
+
+    <h2>📞 Contact Us</h2>
+    <ul>
+      <li>Email: <a href="mailto:ashcakeshop@gmail.com" style="color:#ffcc33;">ashcakeshop@gmail.com</a></li>
+      <li>Facebook: <a href="https://facebook.com/ashcakeshop" target="_blank" style="color:#ffcc33;">facebook.com/ashcakeshop</a></li>
+      <li>Messenger: <a href="https://ashcakeshop" target="_blank" style="color:#ffcc33;">ashcakeshop</a></li>
+       <li>Contact NO.: <a href="09397846406" target="_blank" style="color:#ffcc33;">09397846406</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    Thank you for choosing Ash's Cake Shop! We make every celebration sweeter. 🎉
+  </footer>
+    <div id="deliveryFormContainer" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.7); z-index:999;">
+      <form id="deliveryForm" style="background:#fff; color:#333; padding:30px 20px; border-radius:20px; max-width:350px; margin:80px auto; box-shadow:0 0 20px #ffcc33; position:relative;">
+        <h2 style="color:#ffcc33;">Delivery Details</h2>
+        <label for="customerName">Name:</label><br>
+        <input type="text" id="customerName" name="customerName" required style="width:100%; padding:8px; margin-bottom:12px; border-radius:8px; border:1px solid #ccc;"><br>
+        <label for="address">Address:</label><br>
+        <input type="text" id="address" name="address" required style="width:100%; padding:8px; margin-bottom:12px; border-radius:8px; border:1px solid #ccc;"><br>
+  <label for="contact">Contact Number:</label><br>
+  <input type="text" id="contact" name="contact" required style="width:100%; padding:8px; margin-bottom:12px; border-radius:8px; border:1px solid #ccc;"><br>
+        <label for="cake">Cake you want:</label><br>
+        <input type="text" id="cake" name="cake" required style="width:100%; padding:8px; margin-bottom:12px; border-radius:8px; border:1px solid #ccc;"><br>
+        <button type="submit" style="background:#ffcc33; color:#333; border:none; border-radius:25px; padding:10px 20px; font-weight:bold; cursor:pointer;">Submit</button>
+        <button type="button" onclick="closeDeliveryForm()" style="background:#ccc; color:#333; border:none; border-radius:25px; padding:10px 20px; font-weight:bold; cursor:pointer; margin-left:10px;">Cancel</button>
+      </form>
+    </div>
+    <script>
+      function showDeliveryForm() {
+        document.getElementById('deliveryFormContainer').style.display = 'block';
+      }
+      var btn1 = document.getElementById('deliveryBtn');
+      if (btn1) btn1.onclick = showDeliveryForm;
+      var btn2 = document.getElementById('deliveryBtn2');
+      if (btn2) btn2.onclick = showDeliveryForm;
+      function closeDeliveryForm() {
+        document.getElementById('deliveryFormContainer').style.display = 'none';
+      }
+      document.getElementById('deliveryForm').onsubmit = function(e) {
+        e.preventDefault();
+        alert('Thank you for your order, ' + document.getElementById('customerName').value + '! We will deliver your ' + document.getElementById('cake').value + ' to ' + document.getElementById('address').value + '.');
+        closeDeliveryForm();
+        this.reset();
+      };
+    </script>
+</body>
+</html>
